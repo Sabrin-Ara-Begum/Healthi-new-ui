@@ -4,3 +4,7 @@ node_modules/
 .dev.vars
 worker-configuration.d.ts
 .env
+venv/
+fastapi_service/venv/
+__pycache__/
+*.pyc

@@ -1,0 +1,510 @@
+=== CATEGORY: CARDIOVASCULAR CLINICAL GUIDELINES ===
+Guideline Ref #CAR-001: Hypertension Stage 1 criteria: systolic 130-139 mmHg or diastolic 80-89 mmHg. Non-pharmacological lifestyle changes indicated.
+Clinical Protocol Context: When evaluating cardiovascular symptoms related to Hypertension Stage 1 criteria: systolic , clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #CAR-002: Hypertension Stage 2 criteria: systolic >= 140 mmHg or diastolic >= 90 mmHg. Combination pharmacotherapy usually initiated.
+Clinical Protocol Context: When evaluating cardiovascular symptoms related to Hypertension Stage 2 criteria: systolic , clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #CAR-003: Hypertensive Urgency vs Emergency: Emergency features acute end-organ damage (chest pain, stroke, pulmonary edema, encephalopathy).
+Clinical Protocol Context: When evaluating cardiovascular symptoms related to Hypertensive Urgency vs Emergency: Emerg, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #CAR-004: Acute Coronary Syndrome: substernal pressure radiating to jaw, left arm, diaphoresis. Immediate 12-lead ECG and emergency transport.
+Clinical Protocol Context: When evaluating cardiovascular symptoms related to Acute Coronary Syndrome: substernal pres, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #CAR-005: Heart Failure exacerbation: bilateral lower extremity pitting edema, orthopnea, paroxysmal nocturnal dyspnea, S3 gallop.
+Clinical Protocol Context: When evaluating cardiovascular symptoms related to Heart Failure exacerbation: bilateral lo, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #CAR-006: Atrial Fibrillation: irregularly irregular pulse, stroke risk assessed via CHA2DS2-VASc score; rate vs rhythm control strategies.
+Clinical Protocol Context: When evaluating cardiovascular symptoms related to Atrial Fibrillation: irregularly irregul, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #CAR-007: Aortic Dissection: sudden tearing chest or interscapular back pain, pulse differential between upper extremities. Stat CT angiogram.
+Clinical Protocol Context: When evaluating cardiovascular symptoms related to Aortic Dissection: sudden tearing chest , clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #CAR-008: Infective Endocarditis: new heart murmur, fever of unknown origin, Duke criteria, blood cultures before antimicrobial therapy.
+Clinical Protocol Context: When evaluating cardiovascular symptoms related to Infective Endocarditis: new heart murmur, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #CAR-009: Deep Vein Thrombosis: unilateral calf swelling > 3cm, erythema, localized tenderness, Wells score calculation, compressive duplex ultrasound.
+Clinical Protocol Context: When evaluating cardiovascular symptoms related to Deep Vein Thrombosis: unilateral calf sw, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #CAR-010: Pulmonary Embolism: sudden pleuritic chest pain, dyspnea, tachycardia, hypoxia. PESI score for risk stratification, CT pulmonary angiography.
+Clinical Protocol Context: When evaluating cardiovascular symptoms related to Pulmonary Embolism: sudden pleuritic che, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+=== CATEGORY: RESPIRATORY CLINICAL GUIDELINES ===
+Guideline Ref #RES-001: Acute viral bronchitis: cough lasting 1-3 weeks, afebrile or low-grade fever. Antibiotics not recommended in healthy adults.
+Clinical Protocol Context: When evaluating respiratory symptoms related to Acute viral bronchitis: cough lasting 1-, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #RES-002: Community-acquired pneumonia: productive cough with purulent or rust-colored sputum, fever, tachypnea, focal crackles on auscultation.
+Clinical Protocol Context: When evaluating respiratory symptoms related to Community-acquired pneumonia: productive, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #RES-003: Asthma severity classification: intermittent, mild persistent, moderate persistent, severe persistent based on daytime and nighttime symptoms.
+Clinical Protocol Context: When evaluating respiratory symptoms related to Asthma severity classification: intermit, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #RES-004: Asthma exacerbation protocol: nebulized albuterol + ipratropium, systemic corticosteroids (prednisone 40-50mg), oxygen target 93-95%.
+Clinical Protocol Context: When evaluating respiratory symptoms related to Asthma exacerbation protocol: nebulized , clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #RES-005: COPD GOLD staging: post-bronchodilator FEV1/FVC < 0.70 confirms airflow limitation. Inhaled bronchodilators form the backbone of treatment.
+Clinical Protocol Context: When evaluating respiratory symptoms related to COPD GOLD staging: post-bronchodilator F, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #RES-006: Tension pneumothorax: unilateral absent breath sounds, tracheal deviation away from affected side, hypotension. Immediate needle decompression.
+Clinical Protocol Context: When evaluating respiratory symptoms related to Tension pneumothorax: unilateral absent , clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #RES-007: Pleural effusion: dullness to percussion, decreased tactile fremitus. Light criteria used to distinguish transudative vs exudative fluid.
+Clinical Protocol Context: When evaluating respiratory symptoms related to Pleural effusion: dullness to percussion, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #RES-008: Obstructive Sleep Apnea: loud snoring, witnessed apneas, daytime somnolence, STOP-BANG screening questionnaire, polysomnography.
+Clinical Protocol Context: When evaluating respiratory symptoms related to Obstructive Sleep Apnea: loud snoring, w, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #RES-009: Idiopathic pulmonary fibrosis: chronic dry cough, bibasilar inspiratory crackles (Velcro-like), digital clubbing, high-resolution CT findings.
+Clinical Protocol Context: When evaluating respiratory symptoms related to Idiopathic pulmonary fibrosis: chronic d, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #RES-010: Hypoxemic respiratory failure: PaO2 < 60 mmHg on room air. Indications for non-invasive positive pressure ventilation vs intubation.
+Clinical Protocol Context: When evaluating respiratory symptoms related to Hypoxemic respiratory failure: PaO2 < 60, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+=== CATEGORY: PHARMACOLOGY & OTC CLINICAL GUIDELINES ===
+Guideline Ref #PHA-001: Acetaminophen (Paracetamol): max adult dose 4000mg/day. Overdose causes toxic metabolite NAPQI buildup. Antidote is N-acetylcysteine (NAC).
+Clinical Protocol Context: When evaluating pharmacology & otc symptoms related to Acetaminophen (Paracetamol): max adult d, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #PHA-002: Ibuprofen: NSAID inhibiting COX-1 and COX-2. Contraindicated in active peptic ulcer disease, severe CKD, and third trimester of pregnancy.
+Clinical Protocol Context: When evaluating pharmacology & otc symptoms related to Ibuprofen: NSAID inhibiting COX-1 and CO, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #PHA-003: Aspirin: irreversible platelet COX-1 inhibition. Avoid in pediatric viral infections due to fatal Reye syndrome risk.
+Clinical Protocol Context: When evaluating pharmacology & otc symptoms related to Aspirin: irreversible platelet COX-1 inh, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #PHA-004: Amoxicillin: aminopenicillin beta-lactam. First-line for acute otitis media, bacterial sinusitis, and streptococcal pharyngitis.
+Clinical Protocol Context: When evaluating pharmacology & otc symptoms related to Amoxicillin: aminopenicillin beta-lactam, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #PHA-005: Metformin: biguanide oral antihyperglycemic. Inhibits hepatic gluconeogenesis. Risk of lactic acidosis; withhold prior to iodinated contrast.
+Clinical Protocol Context: When evaluating pharmacology & otc symptoms related to Metformin: biguanide oral antihyperglyce, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #PHA-006: Omeprazole: proton pump inhibitor suppressing gastric acid secretion. Long-term risks include hypomagnesemia, C. difficile, and B12 deficiency.
+Clinical Protocol Context: When evaluating pharmacology & otc symptoms related to Omeprazole: proton pump inhibitor suppre, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #PHA-007: Lisinopril: ACE inhibitor causing vasodilation and reducing aldosterone. Common side effect: dry persistent cough and hyperkalemia.
+Clinical Protocol Context: When evaluating pharmacology & otc symptoms related to Lisinopril: ACE inhibitor causing vasodi, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #PHA-008: Losartan: Angiotensin II receptor blocker. Excellent alternative to ACE inhibitors in patients who develop bradykinin-mediated cough.
+Clinical Protocol Context: When evaluating pharmacology & otc symptoms related to Losartan: Angiotensin II receptor blocke, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #PHA-009: Amlodipine: dihydropyridine calcium channel blocker. Potent vasodilator for hypertension. Common dose-dependent side effect is peripheral ankle edema.
+Clinical Protocol Context: When evaluating pharmacology & otc symptoms related to Amlodipine: dihydropyridine calcium chan, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #PHA-010: Cetirizine: second-generation non-sedating H1 antihistamine. Effective for seasonal allergic rhinitis, urticaria, and dermatographia.
+Clinical Protocol Context: When evaluating pharmacology & otc symptoms related to Cetirizine: second-generation non-sedati, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+=== CATEGORY: GASTROINTESTINAL CLINICAL GUIDELINES ===
+Guideline Ref #GAS-001: GERD alarm symptoms: progressive dysphagia, unintentional weight loss, hematemesis, persistent vomiting, early satiety. Require endoscopy.
+Clinical Protocol Context: When evaluating gastrointestinal symptoms related to GERD alarm symptoms: progressive dysphag, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #GAS-002: Peptic ulcer disease: epigastric burning pain. Duodenal ulcer improves with food; gastric ulcer worsens with food.
+Clinical Protocol Context: When evaluating gastrointestinal symptoms related to Peptic ulcer disease: epigastric burning, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #GAS-003: Acute appendicitis: periumbilical pain migrating to right lower quadrant (McBurney point), anorexia, low-grade fever, leukocytosis.
+Clinical Protocol Context: When evaluating gastrointestinal symptoms related to Acute appendicitis: periumbilical pain m, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #GAS-004: Acute cholecystitis: severe right upper quadrant pain post-fatty meal, Murphy sign positive, gallbladder wall thickening on ultrasound.
+Clinical Protocol Context: When evaluating gastrointestinal symptoms related to Acute cholecystitis: severe right upper , clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #GAS-005: Acute pancreatitis: severe epigastric pain radiating to back, alleviated by leaning forward, serum lipase elevated > 3x upper normal limit.
+Clinical Protocol Context: When evaluating gastrointestinal symptoms related to Acute pancreatitis: severe epigastric pa, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #GAS-006: Ulcerative colitis vs Crohn disease: UC involves continuous mucosal inflammation of rectum and colon; Crohn exhibits transmural skip lesions.
+Clinical Protocol Context: When evaluating gastrointestinal symptoms related to Ulcerative colitis vs Crohn disease: UC , clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #GAS-007: Celiac disease: autoimmune enteropathy triggered by dietary gluten. Screening with serum IgA tissue transglutaminase (tTG) antibody.
+Clinical Protocol Context: When evaluating gastrointestinal symptoms related to Celiac disease: autoimmune enteropathy t, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #GAS-008: Clostridioides difficile colitis: watery diarrhea following antibiotic exposure. Diagnosis via stool toxin PCR, treatment with oral vancomycin.
+Clinical Protocol Context: When evaluating gastrointestinal symptoms related to Clostridioides difficile colitis: watery, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #GAS-009: Cirrhosis complications: portal hypertension, ascites, esophageal variceal hemorrhage, spontaneous bacterial peritonitis, hepatic encephalopathy.
+Clinical Protocol Context: When evaluating gastrointestinal symptoms related to Cirrhosis complications: portal hyperten, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #GAS-010: Acute gastrointestinal bleeding: melena indicates upper GI bleeding; bright red blood per rectum (hematochezia) suggests brisk lower GI bleed.
+Clinical Protocol Context: When evaluating gastrointestinal symptoms related to Acute gastrointestinal bleeding: melena , clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+=== CATEGORY: INFECTIOUS DISEASE CLINICAL GUIDELINES ===
+Guideline Ref #INF-001: Sepsis definition: life-threatening organ dysfunction caused by dysregulated host response to infection. SOFA score >= 2 points.
+Clinical Protocol Context: When evaluating infectious disease symptoms related to Sepsis definition: life-threatening orga, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #INF-002: Septic shock: persistent hypotension requiring vasopressors to maintain MAP >= 65 mmHg and serum lactate > 2 mmol/L despite fluid resuscitation.
+Clinical Protocol Context: When evaluating infectious disease symptoms related to Septic shock: persistent hypotension req, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #INF-003: Streptococcal pharyngitis: Centor criteria (absence of cough, swollen tender anterior cervical nodes, fever, tonsillar exudates). Rapid strep test.
+Clinical Protocol Context: When evaluating infectious disease symptoms related to Streptococcal pharyngitis: Centor criter, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #INF-004: Influenza: sudden onset high fever, chills, myalgia, severe malaise, non-productive cough. Early antiviral (oseltamivir) within 48 hours of onset.
+Clinical Protocol Context: When evaluating infectious disease symptoms related to Influenza: sudden onset high fever, chil, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #INF-005: Urinary tract infection (uncomplicated cystitis): dysuria, frequency, urgency, absence of vaginal discharge or fever. Nitrofurantoin 100mg BID x5d.
+Clinical Protocol Context: When evaluating infectious disease symptoms related to Urinary tract infection (uncomplicated c, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #INF-006: Acute pyelonephritis: fever, shaking chills, flank pain, costovertebral angle tenderness, nausea, vomiting. Requires systemic fluoroquinolone/beta-lactam.
+Clinical Protocol Context: When evaluating infectious disease symptoms related to Acute pyelonephritis: fever, shaking chi, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #INF-007: Cellulitis: poorly demarcated, spreading erythema, local warmth, edema. Primary pathogens Streptococcus pyogenes and Staphylococcus aureus.
+Clinical Protocol Context: When evaluating infectious disease symptoms related to Cellulitis: poorly demarcated, spreading, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #INF-008: Infectious mononucleosis: EBV infection triad of fever, pharyngitis, posterior cervical lymphadenopathy, atypical lymphocytosis. Avoid amoxicillin.
+Clinical Protocol Context: When evaluating infectious disease symptoms related to Infectious mononucleosis: EBV infection , clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #INF-009: Lyme disease: early localized stage characterized by erythema migrans (bullseye rash), fatigue, headache, arthralgias. Oral doxycycline treatment.
+Clinical Protocol Context: When evaluating infectious disease symptoms related to Lyme disease: early localized stage char, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #INF-010: Meningitis classic triad: high fever, nuchal rigidity (stiff neck), altered mental status. Kernig and Brudzinski signs positive. Stat lumbar puncture.
+Clinical Protocol Context: When evaluating infectious disease symptoms related to Meningitis classic triad: high fever, nu, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+=== CATEGORY: PEDIATRICS & NEONATAL CLINICAL GUIDELINES ===
+Guideline Ref #PED-001: Neonatal fever: rectal temp >= 38.0 C in infant under 28 days is a medical emergency requiring full septic workup and admission.
+Clinical Protocol Context: When evaluating pediatrics & neonatal symptoms related to Neonatal fever: rectal temp >= 38.0 C in, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #PED-002: Pediatric respiratory distress: subcostal and intercostal retractions, nasal flaring, grunting, tachypnea, cyanosis. Immediate oxygen support.
+Clinical Protocol Context: When evaluating pediatrics & neonatal symptoms related to Pediatric respiratory distress: subcosta, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #PED-003: Croup (laryngotracheobronchitis): parainfluenza virus etiology, barking seal-like cough, inspiratory stridor, steeple sign on neck X-ray. Dexamethasone.
+Clinical Protocol Context: When evaluating pediatrics & neonatal symptoms related to Croup (laryngotracheobronchitis): parain, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #PED-004: Acute bronchiolitis: viral infection (RSV) in infants < 2 years, wheezing, crackles, increased work of breathing. Supportive care and hydration.
+Clinical Protocol Context: When evaluating pediatrics & neonatal symptoms related to Acute bronchiolitis: viral infection (RS, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #PED-005: Dehydration assessment in children: capillary refill time > 2 seconds, skin tenting, dry mucous membranes, sunken eyes, absent tears.
+Clinical Protocol Context: When evaluating pediatrics & neonatal symptoms related to Dehydration assessment in children: capi, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #PED-006: Febrile seizures: occur between 6 months and 5 years during rapid fever rise. Simple febrile seizure lasts < 15 minutes, non-focal.
+Clinical Protocol Context: When evaluating pediatrics & neonatal symptoms related to Febrile seizures: occur between 6 months, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #PED-007: Pediatric acetaminophen dosing: 10-15 mg/kg every 4-6 hours as needed; maximum 5 doses (75 mg/kg) in 24 hours.
+Clinical Protocol Context: When evaluating pediatrics & neonatal symptoms related to Pediatric acetaminophen dosing: 10-15 mg, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #PED-008: Pediatric ibuprofen dosing: 5-10 mg/kg every 6-8 hours with food for children older than 6 months; max daily dose 40 mg/kg.
+Clinical Protocol Context: When evaluating pediatrics & neonatal symptoms related to Pediatric ibuprofen dosing: 5-10 mg/kg e, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #PED-009: Kawasaki disease: fever >= 5 days plus 4 of 5 criteria: conjunctivitis, oral changes (strawberry tongue), cervical adenopathy, rash, extremity changes.
+Clinical Protocol Context: When evaluating pediatrics & neonatal symptoms related to Kawasaki disease: fever >= 5 days plus 4, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #PED-010: Reye syndrome: acute non-inflammatory encephalopathy and fatty liver failure in children following aspirin administration during viral illness.
+Clinical Protocol Context: When evaluating pediatrics & neonatal symptoms related to Reye syndrome: acute non-inflammatory en, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+=== CATEGORY: NEUROLOGY & HEADACHES CLINICAL GUIDELINES ===
+Guideline Ref #NEU-001: Tension headache: bilateral band-like squeezing pressure, mild-to-moderate intensity, not exacerbated by routine physical activity.
+Clinical Protocol Context: When evaluating neurology & headaches symptoms related to Tension headache: bilateral band-like sq, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #NEU-002: Migraine criteria: unilateral, pulsating/throbbing, moderate-to-severe pain, aggravated by movement, photophobia, phonophobia, nausea.
+Clinical Protocol Context: When evaluating neurology & headaches symptoms related to Migraine criteria: unilateral, pulsating, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #NEU-003: Cluster headache: severe unilateral periorbital or temporal pain lasting 15-180 minutes, ipsilateral conjunctival injection, lacrimation, rhinorrhea.
+Clinical Protocol Context: When evaluating neurology & headaches symptoms related to Cluster headache: severe unilateral peri, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #NEU-004: Subarachnoid hemorrhage: sudden onset thunderclap headache reaching maximum intensity within 1 minute, worst headache of life. Non-contrast head CT.
+Clinical Protocol Context: When evaluating neurology & headaches symptoms related to Subarachnoid hemorrhage: sudden onset th, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #NEU-005: Giant cell (temporal) arteritis: new headache in patient > 50 years, jaw claudication, scalp tenderness, elevated ESR/CRP. Risk of permanent blindness.
+Clinical Protocol Context: When evaluating neurology & headaches symptoms related to Giant cell (temporal) arteritis: new hea, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #NEU-006: Acute ischemic stroke: sudden focal neurological deficit (FAST: Face drooping, Arm weakness, Speech difficulty, Time to call 911). IV thrombolysis window 4.5h.
+Clinical Protocol Context: When evaluating neurology & headaches symptoms related to Acute ischemic stroke: sudden focal neur, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #NEU-007: Transient ischemic attack (TIA): temporary episode of neurological dysfunction without acute infarction on neuroimaging. ABCD2 score for stroke risk.
+Clinical Protocol Context: When evaluating neurology & headaches symptoms related to Transient ischemic attack (TIA): tempora, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #NEU-008: Concussion / Mild TBI: Glasgow Coma Scale 13-15, headache, confusion, amnesia, dizziness. Canadian CT Head Rule to determine neuroimaging need.
+Clinical Protocol Context: When evaluating neurology & headaches symptoms related to Concussion / Mild TBI: Glasgow Coma Scal, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #NEU-009: Status epilepticus: continuous seizure lasting >= 5 minutes or recurrent seizures without return to baseline. First-line IV lorazepam/diazepam.
+Clinical Protocol Context: When evaluating neurology & headaches symptoms related to Status epilepticus: continuous seizure l, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #NEU-010: Bells palsy: acute unilateral lower motor neuron facial nerve (CN VII) palsy involving forehead wrinkling. Oral corticosteroids within 72 hours.
+Clinical Protocol Context: When evaluating neurology & headaches symptoms related to Bells palsy: acute unilateral lower moto, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+=== CATEGORY: ENDOCRINOLOGY & METABOLISM CLINICAL GUIDELINES ===
+Guideline Ref #END-001: Type 1 Diabetes Mellitus: autoimmune beta-cell destruction leading to absolute insulin deficiency. Classic triad: polyuria, polydipsia, polyphagia.
+Clinical Protocol Context: When evaluating endocrinology & metabolism symptoms related to Type 1 Diabetes Mellitus: autoimmune bet, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #END-002: Diabetic Ketoacidosis (DKA): glucose > 250 mg/dL, pH < 7.3, bicarbonate < 18 mEq/L, positive serum ketones, Kussmaul breathing, fruity breath.
+Clinical Protocol Context: When evaluating endocrinology & metabolism symptoms related to Diabetic Ketoacidosis (DKA): glucose > 2, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #END-003: Hyperosmolar Hyperglycemic State (HHS): glucose > 600 mg/dL, serum osmolality > 320 mOsm/kg, absence of significant ketoacidosis, profound dehydration.
+Clinical Protocol Context: When evaluating endocrinology & metabolism symptoms related to Hyperosmolar Hyperglycemic State (HHS): , clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #END-004: Hypoglycemia: blood glucose < 70 mg/dL. Rule of 15: 15g simple carbs, wait 15 min, recheck. Severe hypoglycemia requires glucagon or IV dextrose.
+Clinical Protocol Context: When evaluating endocrinology & metabolism symptoms related to Hypoglycemia: blood glucose < 70 mg/dL. , clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #END-005: Primary hypothyroidism: elevated TSH, low free T4. Symptoms: cold intolerance, weight gain, constipation, dry skin, fatigue. Levothyroxine therapy.
+Clinical Protocol Context: When evaluating endocrinology & metabolism symptoms related to Primary hypothyroidism: elevated TSH, lo, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #END-006: Thyrotoxicosis / Graves disease: low TSH, elevated free T4/T3. Exophthalmos, pretibial myxedema, heat intolerance, tremor. Antithyroid drugs/radioiodine.
+Clinical Protocol Context: When evaluating endocrinology & metabolism symptoms related to Thyrotoxicosis / Graves disease: low TSH, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #END-007: Thyroid storm: life-threatening hypermetabolic state with hyperpyrexia, tachycardia, delirium. Multi-drug protocol: beta-blocker, PTU, iodine, hydrocortisone.
+Clinical Protocol Context: When evaluating endocrinology & metabolism symptoms related to Thyroid storm: life-threatening hypermet, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #END-008: Primary adrenal insufficiency (Addisons): fatigue, hyperpigmentation, hypotension, hyponatremia, hyperkalemia. Glucocorticoid and mineralocorticoid replacement.
+Clinical Protocol Context: When evaluating endocrinology & metabolism symptoms related to Primary adrenal insufficiency (Addisons), clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #END-009: Adrenal crisis: acute circulatory collapse in adrenal insufficiency, refractory to vasopressors. Stat IV hydrocortisone 100mg bolus.
+Clinical Protocol Context: When evaluating endocrinology & metabolism symptoms related to Adrenal crisis: acute circulatory collap, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #END-010: Cushing syndrome: hypercortisolemia characterized by central adiposity, moon facies, buffalo hump, purple abdominal striae, proximal muscle weakness.
+Clinical Protocol Context: When evaluating endocrinology & metabolism symptoms related to Cushing syndrome: hypercortisolemia char, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+=== CATEGORY: DERMATOLOGY & ALLERGY CLINICAL GUIDELINES ===
+Guideline Ref #DER-001: Anaphylaxis: acute life-threatening systemic allergic reaction involving airway, breathing, or circulation. Immediate IM epinephrine 0.3-0.5mg.
+Clinical Protocol Context: When evaluating dermatology & allergy symptoms related to Anaphylaxis: acute life-threatening syst, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #DER-002: Epinephrine autoinjector use: inject into anterolateral mid-thigh, hold for 3-5 seconds. Can repeat every 5-15 minutes if response inadequate.
+Clinical Protocol Context: When evaluating dermatology & allergy symptoms related to Epinephrine autoinjector use: inject int, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #DER-003: Urticaria (hives): pruritic, raised erythematous wheals with central pallor that resolve within 24 hours. Second-generation antihistamines first-line.
+Clinical Protocol Context: When evaluating dermatology & allergy symptoms related to Urticaria (hives): pruritic, raised eryt, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #DER-004: Angioedema: swelling of deep dermis and subcutaneous tissues, often lips, eyes, tongue. Bradykinin-mediated (ACE-inhibitor) vs histamine-mediated.
+Clinical Protocol Context: When evaluating dermatology & allergy symptoms related to Angioedema: swelling of deep dermis and , clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #DER-005: Atopic dermatitis (eczema): pruritic, erythematous, scaly lesions on flexural surfaces. Emollients, topical corticosteroids, trigger avoidance.
+Clinical Protocol Context: When evaluating dermatology & allergy symptoms related to Atopic dermatitis (eczema): pruritic, er, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #DER-006: Contact dermatitis: type IV delayed hypersensitivity (e.g. poison ivy, nickel). Linear vesicles, intense pruritus, topical steroid management.
+Clinical Protocol Context: When evaluating dermatology & allergy symptoms related to Contact dermatitis: type IV delayed hype, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #DER-007: Psoriasis: well-demarcated salmon-pink plaques with silvery-white micaceous scales on extensor surfaces (elbows, knees), scalp, Auspitz sign.
+Clinical Protocol Context: When evaluating dermatology & allergy symptoms related to Psoriasis: well-demarcated salmon-pink p, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #DER-008: Shingles (Herpes Zoster): reactivation of varicella-zoster virus, painful dermatomal vesicular rash. Early oral valacyclovir within 72 hours of rash.
+Clinical Protocol Context: When evaluating dermatology & allergy symptoms related to Shingles (Herpes Zoster): reactivation o, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #DER-009: Melanoma ABCDE criteria: Asymmetry, Border irregularity, Color variegation, Diameter > 6mm, Evolving/changing lesion. Full-thickness excisional biopsy.
+Clinical Protocol Context: When evaluating dermatology & allergy symptoms related to Melanoma ABCDE criteria: Asymmetry, Bord, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #DER-010: Stevens-Johnson Syndrome / TEN: severe drug-induced cutaneous reaction with mucosal detachment and epidermal necrosis. Prompt burn unit transfer.
+Clinical Protocol Context: When evaluating dermatology & allergy symptoms related to Stevens-Johnson Syndrome / TEN: severe d, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+=== CATEGORY: MUSCULOSKELETAL CLINICAL GUIDELINES ===
+Guideline Ref #MUS-001: Acute mechanical low back pain: localized to lumbosacral area, aggravated by movement, no radiating pain below knee. Routine imaging not recommended.
+Clinical Protocol Context: When evaluating musculoskeletal symptoms related to Acute mechanical low back pain: localize, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #MUS-002: Cauda equina syndrome: surgical emergency with saddle anesthesia, bowel/bladder incontinence, progressive lower extremity motor weakness.
+Clinical Protocol Context: When evaluating musculoskeletal symptoms related to Cauda equina syndrome: surgical emergenc, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #MUS-003: Acute gouty arthritis: severe monoarticular pain, erythema, swelling, most commonly first MTP joint. Indomethacin, colchicine, or steroids.
+Clinical Protocol Context: When evaluating musculoskeletal symptoms related to Acute gouty arthritis: severe monoarticu, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #MUS-004: Septic arthritis: hot, swollen, acutely tender joint with restricted range of motion, fever. Arthrocentesis with synovial WBC > 50,000/mcL.
+Clinical Protocol Context: When evaluating musculoskeletal symptoms related to Septic arthritis: hot, swollen, acutely , clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #MUS-005: Rheumatoid arthritis: chronic, symmetric polyarthritis affecting small joints of hands/feet, morning stiffness > 1 hour. DMARDs (methotrexate) early.
+Clinical Protocol Context: When evaluating musculoskeletal symptoms related to Rheumatoid arthritis: chronic, symmetric, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #MUS-006: Osteoarthritis: non-inflammatory wear-and-tear of cartilage, pain worse with activity and relieved by rest, Heberden and Bouchard nodes.
+Clinical Protocol Context: When evaluating musculoskeletal symptoms related to Osteoarthritis: non-inflammatory wear-an, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #MUS-007: Ankle sprain (Ottawa Ankle Rules): bone tenderness at posterior malleoli or inability to bear weight for 4 steps indicates need for radiography.
+Clinical Protocol Context: When evaluating musculoskeletal symptoms related to Ankle sprain (Ottawa Ankle Rules): bone , clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #MUS-008: Fracture red flags: obvious deformity, neurovascular compromise (absent distal pulses, numbness), compartment syndrome (pain out of proportion).
+Clinical Protocol Context: When evaluating musculoskeletal symptoms related to Fracture red flags: obvious deformity, n, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #MUS-009: Rotator cuff tear: shoulder pain with overhead activity, weakness on abduction (supraspinatus) and external rotation (infraspinatus).
+Clinical Protocol Context: When evaluating musculoskeletal symptoms related to Rotator cuff tear: shoulder pain with ov, clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+
+Guideline Ref #MUS-010: Carpal tunnel syndrome: paresthesias in median nerve distribution (thumb, index, middle finger). Phalen and Tinel tests positive. Night splints.
+Clinical Protocol Context: When evaluating musculoskeletal symptoms related to Carpal tunnel syndrome: paresthesias in , clinicians assess vitals, medical history, contraindications, and emergency warning signs.
+Triage Decision Rule: If patient reports severe red flags, urgent specialist referral or emergency medical care is mandatory. Supportive home care is limited to uncomplicated, mild presentations.
+Safety Warning: Always check for drug allergies, renal/hepatic impairment, and pregnancy status before recommending medications or clinical interventions.
+

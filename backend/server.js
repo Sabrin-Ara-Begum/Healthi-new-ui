@@ -16,6 +16,7 @@ import moodRoutes from "./routes/mood.js";
 import chatRoutes from "./routes/chat.js";
 import searchRoutes from "./routes/search.js";
 import notificationsRoutes from "./routes/notifications.js";
+import ragRoutes from "./routes/rag.js";
 
 // Model imports
 import SymptomHistory from "./models/SymptomHistory.js";
@@ -51,6 +52,7 @@ app.use("/api/mood", moodRoutes);
 app.use("/api/chat", chatRoutes);
 app.use("/api/search", searchRoutes);
 app.use("/api/notifications", notificationsRoutes);
+app.use("/api/rag", ragRoutes);
 
 /**
  * SYMPTOM CHECKER AI (AI Chat Assistant Endpoint - Legacy fallback)
