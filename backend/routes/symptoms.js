@@ -112,7 +112,7 @@ Medical Background: Existing conditions (${existingConditions || "None"}), Curre
     `;
 
     const completion = await client.chat.completions.create({
-      model: "openai/gpt-3.5-turbo",
+      model: "openai/gpt-4o-mini",
       messages: [
         {
           role: "system",

@@ -116,7 +116,7 @@ Provide a helpful, clear, and reassuring answer:
     try:
         if api_key and api_key.startswith("sk-or-"):
             llm = ChatOpenAI(
-                model="openai/gpt-3.5-turbo",
+                model="openai/gpt-4o-mini",
                 api_key=api_key,
                 base_url="https://openrouter.ai/api/v1"
             )
@@ -124,7 +124,7 @@ Provide a helpful, clear, and reassuring answer:
             answer = response.content
         elif api_key:
             llm = ChatOpenAI(
-                model="gpt-3.5-turbo",
+                model="gpt-4o-mini",
                 api_key=api_key
             )
             response = llm.invoke(prompt)

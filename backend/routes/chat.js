@@ -130,7 +130,7 @@ router.post("/sessions/:id/message", async (req, res) => {
         "X-Title": "Healthi AI",
       },
       body: JSON.stringify({
-        model: "openai/gpt-3.5-turbo",
+        model: "openai/gpt-4o-mini",
         messages: messagesContext,
       }),
     });

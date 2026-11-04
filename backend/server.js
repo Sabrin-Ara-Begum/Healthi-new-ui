@@ -70,7 +70,7 @@ app.post("/api/openrouter/chat", async (req, res) => {
         "X-Title": "Healthi AI",
       },
       body: JSON.stringify({
-        model: "openai/gpt-3.5-turbo",
+        model: "openai/gpt-4o-mini",
         messages: [{ role: "user", content: message }],
       }),
     });
