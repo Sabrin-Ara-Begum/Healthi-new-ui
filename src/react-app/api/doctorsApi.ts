@@ -12,13 +12,23 @@ export const reverseGeocode = async (lat: number, lng: number) => {
   return res.json();
 };
 
-export const findDoctors = async (specialty: string, location: string) => {
+export const findDoctors = async (
+  specialty: string,
+  location: string,
+  options?: { lat?: number; lng?: number; countryCode?: string }
+) => {
   const res = await fetch(`${API_BASE}/api/doctors/find`, {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
     },
-    body: JSON.stringify({ specialty, location }),
+    body: JSON.stringify({
+      specialty,
+      location,
+      lat: options?.lat,
+      lng: options?.lng,
+      countryCode: options?.countryCode,
+    }),
   });
   if (!res.ok) throw new Error("Failed to find doctors");
   return res.json();

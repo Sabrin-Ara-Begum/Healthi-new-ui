@@ -15,6 +15,7 @@ interface Doctor {
   specialty: string;
   hospital: string;
   location: string;
+  distanceKm?: number;
   phone: string;
   experience: string;
   qualification: string;
@@ -48,19 +49,27 @@ export default function FindDoctor({ onNotificationClick }: FindDoctorProps) {
   const [doctors, setDoctors] = useState<Doctor[]>([]);
   const [loading, setLoading] = useState(false);
   const [userLocation, setUserLocation] = useState("");
+  const [userCoords, setUserCoords] = useState<{ lat: number; lng: number } | null>(null);
+  const [detectedCity, setDetectedCity] = useState("");
+  const [countryCode, setCountryCode] = useState("");
+  const [searchRadiusKm, setSearchRadiusKm] = useState<number | null>(null);
   const [locationPermissionDenied, setLocationPermissionDenied] = useState(false);
   
   const [bookmarks, setBookmarks] = useState<any[]>([]);
 
   useEffect(() => {
     const specialist = localStorage.getItem("recommendedSpecialist");
-    if (specialist) {
+    if (specialist && userLocation) {
       setSearch(specialist);
       setSelectedSpecialty(specialist);
       localStorage.removeItem("recommendedSpecialist");
-      setTimeout(() => fetchDoctorsApi(specialist, userLocation), 100);
+      fetchDoctorsApi(specialist, userLocation);
+    } else if (specialist && locationPermissionDenied) {
+      setSearch(specialist);
+      setSelectedSpecialty(specialist);
+      localStorage.removeItem("recommendedSpecialist");
     }
-  }, [userLocation]);
+  }, [userLocation, locationPermissionDenied]);
 
   useEffect(() => {
     if (!navigator.geolocation) {
@@ -70,18 +79,26 @@ export default function FindDoctor({ onNotificationClick }: FindDoctorProps) {
     navigator.geolocation.getCurrentPosition(
       async (position) => {
         const { latitude, longitude } = position.coords;
+        setUserCoords({ lat: latitude, lng: longitude });
         try {
           const data = await reverseGeocode(latitude, longitude);
-          const city = data.city && data.city !== "Unknown Location" ? data.city : "Sivasagar";
+          const city = data.city && data.city !== "Unknown Location" ? data.city : "Current Location";
           setUserLocation(city);
+          setDetectedCity(city);
+          setCountryCode(data.countryCode || "");
           setLocationPermissionDenied(false);
         } catch {
-          setUserLocation("Sivasagar");
+          setUserLocation("Current Location");
+          setDetectedCity("Current Location");
+          setCountryCode("");
         }
       },
       () => {
         setLocationPermissionDenied(true);
-        setUserLocation(""); 
+        setUserLocation("");
+        setUserCoords(null);
+        setDetectedCity("");
+        setCountryCode("");
       }
     );
   }, []);
@@ -104,8 +121,23 @@ export default function FindDoctor({ onNotificationClick }: FindDoctorProps) {
     if (!specialtyQuery.trim()) return;
     try {
       setLoading(true);
-      const data = await findDoctors(specialtyQuery === "All" ? "Doctor" : specialtyQuery, loc);
+      const trimmedLoc = loc.trim();
+      const useGpsCoords =
+        userCoords !== null &&
+        trimmedLoc.toLowerCase() === detectedCity.trim().toLowerCase();
+      const data = await findDoctors(
+        specialtyQuery === "All" ? "Doctor" : specialtyQuery,
+        trimmedLoc,
+        useGpsCoords
+          ? {
+              lat: userCoords.lat,
+              lng: userCoords.lng,
+              countryCode: countryCode || undefined,
+            }
+          : undefined
+      );
       setDoctors(data.doctors || []);
+      setSearchRadiusKm(data.searchRadiusKm ?? null);
     } catch (err) {
       console.error(err);
     } finally {
@@ -282,6 +314,13 @@ export default function FindDoctor({ onNotificationClick }: FindDoctorProps) {
         )}
 
         {/* Doctor Cards */}
+        {!loading && searchRadiusKm !== null && filteredDoctors.length > 0 && (
+          <p className="text-sm text-gray-500 dark:text-gray-400">
+            {searchRadiusKm <= 10
+              ? `Showing results within ${searchRadiusKm} km${userLocation ? ` of ${userLocation}` : ""}.`
+              : `Expanded search to ${searchRadiusKm} km${userLocation ? ` around ${userLocation}` : ""} to find nearby doctors.`}
+          </p>
+        )}
         <div id="doctor-list" className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
           {filteredDoctors.length > 0 ? (
             filteredDoctors.map((doctor) => {
@@ -290,7 +329,7 @@ export default function FindDoctor({ onNotificationClick }: FindDoctorProps) {
               return (
                 <div
                   key={doctor.id}
-                  className="bg-white dark:bg-gray-800 rounded-2xl p-6 border border-gray-100 dark:border-gray-700 shadow-sm hover:shadow-md transition-shadow relative flex flex-col h-full"
+                  className="bg-white dark:bg-gray-800 rounded-2xl p-6 border border-gray-100 dark:border-gray-700 shadow-sm hover:shadow-md transition-shadow relative flex flex-col h-full min-w-0 overflow-hidden"
                 >
                   <button 
                     onClick={() => handleBookmarkToggle(doctor)}
@@ -326,15 +365,23 @@ export default function FindDoctor({ onNotificationClick }: FindDoctorProps) {
                     </div>
                   </div>
 
-                  <a
-                    href={doctor.mapsUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-2 text-sm text-blue-600 dark:text-blue-400 hover:underline mb-5 w-fit"
-                  >
-                    <MapPin className="w-4 h-4 shrink-0" />
-                    <span className="truncate">{doctor.location}</span>
-                  </a>
+                  <div className="mb-5 min-w-0">
+                    <a
+                      href={doctor.mapsUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      title={doctor.location}
+                      className="flex items-start gap-2 text-sm text-blue-600 dark:text-blue-400 hover:underline max-w-full w-fit min-w-0"
+                    >
+                      <MapPin className="w-4 h-4 shrink-0 mt-0.5" />
+                      <span className="min-w-0 break-words line-clamp-2">{doctor.location}</span>
+                    </a>
+                    {doctor.distanceKm !== undefined && (
+                      <p className="text-xs text-gray-500 dark:text-gray-400 mt-1 pl-6">
+                        {doctor.distanceKm} km away
+                      </p>
+                    )}
+                  </div>
 
                   <div className="grid grid-cols-2 gap-2 mt-auto mb-5">
                     <div className="bg-purple-50 dark:bg-gray-700/50 rounded-xl p-2.5 text-center">
